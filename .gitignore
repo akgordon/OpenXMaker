@@ -1,0 +1,39 @@
+# Local research and vendor artifacts
+/research/
+*.pcap
+*.pcapng
+*.xcode
+!testdata/public/*.xcode
+*.xstk
+*.log
+*.log.*
+zkapp
+extras_util.so
+klippy_research.zip
+printer.cfg
+preferences.json
+.env
+.env.*
+/local/
+# Go / Wails outputs
+/bin/
+/dist/
+/build/bin/
+*.exe
+*.exe~
+snapshots.jsonl
+*.test
+coverage.out
+/frontend/node_modules/
+/frontend/dist/
+cmd/openxmaker-desktop/frontend/node_modules/
+cmd/openxmaker-desktop/frontend/dist/*
+!cmd/openxmaker-desktop/frontend/dist/gitkeep
+cmd/openxmaker-desktop/frontend/wailsjs/
+cmd/openxmaker-desktop/frontend/package.json.md5
+cmd/openxmaker-desktop/build/bin/
+# Local IDE / OS
+.vscode/
+.cursor/local/
+.DS_Store
+Thumbs.db

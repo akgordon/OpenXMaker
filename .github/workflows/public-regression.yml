@@ -1,0 +1,22 @@
+name: Public regression
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  public:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.27.0"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install Wails CLI
+        run: go install github.com/wailsapp/wails/v2/cmd/wails@v2.17.4
+      - name: Public regression
+        shell: powershell
+        run: powershell -NoProfile -File scripts\test-public.ps1

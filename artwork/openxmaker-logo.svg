@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="OpenXMaker">
+  <rect width="256" height="256" rx="48" fill="#12161c"/>
+  <rect x="18" y="18" width="220" height="220" rx="40" fill="#1b212b"/>
+  <!-- Original OpenXMaker mark: a geometric X built from layered print paths. -->
+  <g fill="#3b82f6">
+    <rect x="46" y="58" width="36" height="16" rx="3"/>
+    <rect x="62" y="82" width="36" height="16" rx="3"/>
+    <rect x="78" y="106" width="36" height="16" rx="3"/>
+    <rect x="110" y="120" width="36" height="16" rx="3"/>
+    <rect x="142" y="106" width="36" height="16" rx="3"/>
+    <rect x="158" y="82" width="36" height="16" rx="3"/>
+    <rect x="174" y="58" width="36" height="16" rx="3"/>
+    <rect x="46" y="182" width="36" height="16" rx="3"/>
+    <rect x="62" y="158" width="36" height="16" rx="3"/>
+    <rect x="78" y="134" width="36" height="16" rx="3"/>
+    <rect x="142" y="134" width="36" height="16" rx="3"/>
+    <rect x="158" y="158" width="36" height="16" rx="3"/>
+    <rect x="174" y="182" width="36" height="16" rx="3"/>
+  </g>
+  <g fill="#7eb0ff">
+    <rect x="50" y="60" width="28" height="4" rx="2"/>
+    <rect x="66" y="84" width="28" height="4" rx="2"/>
+    <rect x="82" y="108" width="28" height="4" rx="2"/>
+    <rect x="114" y="122" width="28" height="4" rx="2"/>
+    <rect x="146" y="108" width="28" height="4" rx="2"/>
+    <rect x="162" y="84" width="28" height="4" rx="2"/>
+    <rect x="178" y="60" width="28" height="4" rx="2"/>
+    <rect x="50" y="184" width="28" height="4" rx="2"/>
+    <rect x="66" y="160" width="28" height="4" rx="2"/>
+    <rect x="82" y="136" width="28" height="4" rx="2"/>
+    <rect x="146" y="136" width="28" height="4" rx="2"/>
+    <rect x="162" y="160" width="28" height="4" rx="2"/>
+    <rect x="178" y="184" width="28" height="4" rx="2"/>
+  </g>
+  <polygon points="128,36 140,56 116,56" fill="#f0b35a"/>
+  <rect x="122" y="54" width="12" height="10" rx="2" fill="#f0b35a"/>
+</svg>

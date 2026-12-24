@@ -1,0 +1,152 @@
+/// <reference types="vite/client" />
+
+interface DesktopView {
+  address: string;
+  savedAddress: string;
+  connection: string;
+  connectionLabel: string;
+  identity: string;
+  ready: string;
+  readyLabel: string;
+  statusMessage: string;
+  nozzleCurrent: string;
+  nozzleTarget: string;
+  progressPercent: string;
+  progressValue: number;
+  currentFile: string;
+  elapsed: string;
+  recovery: string;
+  lastUpdate: string;
+  stale: boolean;
+  error: string;
+  footer: string;
+  appVersion: string;
+  log: string[];
+  generation: number;
+  modelState: string;
+  modelStateLabel: string;
+  modelSource: string;
+  modelKind: string;
+  modelDimensions: string;
+  modelLayers: string;
+  modelTime: string;
+  modelFilament: string;
+  modelConversion: string;
+  modelValidation: string;
+  modelPreparedName: string;
+  modelPreparedSize: string;
+  modelDetails: string;
+  modelError: string;
+  modelActionLabel: string;
+  modelCanConvert: boolean;
+  modelCanValidate: boolean;
+  modelCanSave: boolean;
+  modelCanClear: boolean;
+  modelBusy: boolean;
+  uploadState: string;
+  uploadLabel: string;
+  uploadFile: string;
+  uploadBytes: string;
+  uploadHash: string;
+  uploadReady: string;
+  uploadStoredCount: string;
+  uploadStorageWarning: boolean;
+  uploadStorageText: string;
+  uploadCanRefresh: boolean;
+  uploadCanAuthorize: boolean;
+  uploadCanSend: boolean;
+  uploadCanRecover: boolean;
+  uploadBusy: boolean;
+  uploadStage: string;
+  uploadDetails: string;
+  printState: string;
+  printLabel: string;
+  printMessage: string;
+  printReady: string;
+  printVerified: string;
+  printFile: string;
+  printDetails: string;
+  printPreflight: number;
+  printCanCheck: boolean;
+  printCanAuthorize: boolean;
+  printCanStart: boolean;
+  printEndpoint: string;
+  printControlsNote: string;
+  printHistorical: boolean;
+  printHistory: string;
+  printUncertain: boolean;
+  printPrepared: string;
+  cameraState: string;
+  cameraMessage: string;
+  cameraEnabled: boolean;
+  cameraFps: number;
+  cameraLastFrame: string;
+  cameraActivation: number;
+  cameraFrameGeneration: number;
+  cameraWidth: number;
+  cameraHeight: number;
+  filesState: string;
+  filesMessage: string;
+  files: { name: string; size: string }[];
+  filesCanPrepare: boolean;
+  filesPrepareNote: string;
+  printerPrinting: boolean;
+  downloadMessage: string;
+  uploadAckRequired: boolean;
+  printConfirmVisible: boolean;
+  session: number;
+  uploadMessage: string;
+  uploadEndpoint: string;
+  uploadHistorical: boolean;
+  uploadHistory: string;
+  uploadPreflight: number;
+  uploadPrepareGen: number;
+}
+
+interface CameraFrame {
+  session: number;
+  activation: number;
+  generation: number;
+  mime: string;
+  width: number;
+  height: number;
+  capturedAt: string;
+  live: boolean;
+  data: string | number[];
+}
+
+interface Window {
+  go?: {
+    main?: {
+      App?: {
+        GetSnapshot: () => Promise<DesktopView>;
+        Connect: (address: string) => Promise<DesktopView>;
+        Disconnect: () => Promise<DesktopView>;
+        BrowseModel: () => Promise<DesktopView>;
+        ConvertAndValidate: () => Promise<DesktopView>;
+        ValidateSelected: () => Promise<DesktopView>;
+        ClearModel: () => Promise<DesktopView>;
+        SavePrepared: () => Promise<DesktopView>;
+        RefreshUpload: () => Promise<DesktopView>;
+        AuthorizeUpload: (storageAck: boolean) => Promise<DesktopView>;
+        SetUploadStorageAck: (ack: boolean) => Promise<DesktopView>;
+        UploadPrepared: () => Promise<DesktopView>;
+        CheckUploadRecovery: () => Promise<DesktopView>;
+        CheckPrintReadiness: () => Promise<DesktopView>;
+        AuthorizePrint: (preflightID: number, confirmed: boolean) => Promise<DesktopView>;
+        SetPrintConfirmation: (confirmed: boolean) => Promise<DesktopView>;
+        ResolvePrintUncertainty: (inspected: boolean) => Promise<DesktopView>;
+        RefreshStoredFiles: () => Promise<DesktopView>;
+        SetCameraEnabled: (enabled: boolean) => Promise<DesktopView>;
+        SetCameraFPS: (fps: number) => Promise<DesktopView>;
+        GetCameraFrame: () => Promise<CameraFrame>;
+        DownloadStoredFile: (name: string) => Promise<DesktopView>;
+        PrepareStoredFile: (name: string, session: number, endpoint: string) => Promise<DesktopView>;
+        BeginAuthorizedPrint: () => Promise<DesktopView>;
+      };
+    };
+  };
+  runtime?: {
+    EventsOn: (event: string, callback: (view: DesktopView) => void) => void;
+  };
+}

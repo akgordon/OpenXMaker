@@ -1,0 +1,22 @@
+OpenXMaker 1.0.0 portable package
+
+This package does not require an installer. It is not completely self-contained.
+
+1. Extract the ZIP to a folder you control.
+2. Confirm Microsoft Edge WebView2 Runtime is installed.
+3. Start OpenXMaker.exe.
+
+Settings are stored in %AppData%\OpenXMaker\settings.json.
+The portable package does not write settings beside OpenXMaker.exe.
+
+OpenXMaker starts disconnected and does not connect to a printer automatically.
+It does not start with Windows.
+
+User documentation is in the docs folder.
+LICENSE, DISCLAIMER.md, THIRD_PARTY_NOTICES.md, and this PORTABLE.txt file are at the package root.
+The validated OrcaSlicer profile is in the profiles folder.
+Download OrcaSlicer 2.5.4 separately from https://github.com/SoftFever/OrcaSlicer/releases.
+OrcaSlicer itself is not included.
+
+This candidate release is unsigned. Windows SmartScreen may warn before the application starts.
+Verify the published SHA-256 hashes. Do not disable Windows security protections.
