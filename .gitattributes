@@ -1,0 +1,7 @@
+# Preserve exact line endings in test fixtures
+testdata/public/*.gcode text eol=lf
+profiles/orcaslicer/machine_start_gcode.txt text eol=lf
+
+# Preserve binary file contents
+*.xcode -text
+*.orca_printer -text
